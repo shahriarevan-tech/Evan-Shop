@@ -1,0 +1,25 @@
+
+{
+  "name": "বাংলা উচ্চারণ অভিধান",
+  "short_name": "উচ্চারণ অভিধান",
+  "description": "প্রমিত বাংলা উচ্চারণ ও প্রশিক্ষণ স্টুডিও",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#01110a",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3898/3898082.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3898/3898082.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

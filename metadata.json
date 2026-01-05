@@ -1,0 +1,8 @@
+{
+  "name": "বাংলা উচ্চারণ অভিধান",
+  "description": "An interactive Bangla pronunciation dictionary and guide inspired by the standards of Bangla Academy and Naren Biswas, powered by Gemini AI.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
